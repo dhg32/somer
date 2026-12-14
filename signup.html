@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سومر سينما - Create Account</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="sumer-logo.jpg" alt="Sumer Cinema Logo" width="70" height="50">
+        </div>
+        <nav>
+            <a href="index.html">What's on</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="signin.html">Sign In</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="auth-card">
+            <h2>Create Account</h2>
+            <p>Join Sumer Cinema to book your tickets easily</p>
+
+            <form onsubmit="signupMessage(event)">
+                <div class="form-group">
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" minlength="3" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="0770 000 0000" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="At least 6 characters" minlength="6" required>
+                </div>
+
+                <button type="submit" class="submit-btn">Create Account</button>
+            </form>
+
+            <p class="switch-auth">Already have an account? <a href="signin.html">Sign In</a></p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

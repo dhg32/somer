@@ -1,0 +1,151 @@
+/* تنسيق خلفية الصفحة والخط الافتراضي */
+body {
+  background-color: #0d0f14;
+  color: #f1f1f1;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* الشريط العلوي */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  background-color: #151922;
+  border-bottom: 3px solid #00e5ff;
+  box-shadow: 0px 5px 15px rgba(0, 229, 255, 0.15);
+  box-sizing: border-box;
+}
+
+/* تنسيق الشعار الدائري */
+header img {
+  height: auto;
+  border-radius: 50%;
+  margin-right: 20px;
+  border: 2px solid #ff2a6d;
+}
+
+/* روابط التنقل */
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+nav a:hover {
+  color: #00e5ff;
+  background-color: #1f2533;
+}
+
+/* عنوان الصفحة الرئيسي */
+main h4 {
+  position: relative;
+  text-align: center;
+  color: #00e5ff;
+}
+
+/* صورة ملصق الفيلم */
+.movie-poster {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* بطاقة الفيلم */
+.movie-card, .card {
+  display: inline-block;
+  padding: 20px;
+  margin: 15px;
+  background-color: #161b26;
+  border: 1px solid #262e40;
+  border-radius: 14px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+}
+
+.card img {
+  width: 220px;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* مدة عرض الفيلم */
+.card h5 {
+  color: #ff2a6d !important;
+}
+
+/* قسم تفاصيل الفيلم */
+.movie-details {
+  padding: 20px 30px;
+}
+
+.movie-details h1 {
+  color: #00e5ff;
+}
+
+.movie-details p, .movie-details li {
+  color: #dcdcdc;
+  line-height: 1.6;
+}
+
+/* عناوين حقول الحجز */
+.movie-details label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  color: #00e5ff;
+  font-weight: bold;
+}
+
+/* مربعات الإدخال */
+.movie-details input {
+  display: block;
+  width: 250px;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #2e384d;
+  background-color: #0d0f14;
+  color: #ffffff;
+}
+
+/* شريط التصنيف */
+.filter-bar {
+  margin: 20px 0;
+}
+
+/* تنسيق الأزرار */
+a.btn, button.btn {
+  display: inline-block;
+  padding: 10px 22px;
+  margin-top: 10px;
+  background-color: #ff2a6d;
+  color: #ffffff;
+  border: 1px solid #ff2a6d;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+a.btn:hover, button.btn:hover {
+  background-color: #00e5ff;
+  border-color: #00e5ff;
+  color: #0d0f14;
+}
+
+/* الزر النشط */
+a.btn.active {
+  background-color: #ff2a6d;
+  color: #ffffff;
+}
